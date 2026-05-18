@@ -1,0 +1,8 @@
+version : '3.9'
+
+services:
+  redis:
+    image: redis:7
+    container_name: redis_queue_demo
+    ports:
+      - "6380:6379"
